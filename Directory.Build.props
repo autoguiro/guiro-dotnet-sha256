@@ -1,0 +1,19 @@
+<Project>
+  <PropertyGroup>
+    <RepoRoot>$(MSBuildThisFileDirectory)</RepoRoot>
+    <GuiroVersion>$([System.IO.File]::ReadAllText('$(RepoRoot)GUIRO_VERSION').Trim())</GuiroVersion>
+    <Version>$(GuiroVersion)</Version>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Deterministic>true</Deterministic>
+    <Authors>insigmo</Authors>
+    <Copyright>insigmo</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/autoguiro/guiro-dotnet</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/autoguiro/guiro-dotnet</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+</Project>
